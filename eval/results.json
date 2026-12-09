@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-09T08:27:50.672Z",
+  "dataset": {
+    "reports": 32,
+    "lost": 15,
+    "found": 17,
+    "labelledPairs": 10,
+    "candidatesPerLostItem": 17
+  },
+  "threshold": 45,
+  "matcher": {
+    "top1Accuracy": 1,
+    "recallAt5": 1,
+    "labelledPairs": 10,
+    "surfacedPairs": 12,
+    "correctSurfacedPairs": 10,
+    "surfacedRecall": 1,
+    "surfacedPrecision": 0.8333333333333334,
+    "falseMatchRate": 0.16666666666666663,
+    "falsePositives": [
+      {
+        "lost": "Clear phone case missing",
+        "found": "Black phone case found",
+        "score": 61
+      },
+      {
+        "lost": "Spiral notebook with physics notes",
+        "found": "Green notebook with chemistry notes",
+        "score": 52
+      }
+    ],
+    "misses": [],
+    "medianRuntimeMs": 14.874
+  },
+  "baseline": {
+    "top1Accuracy": 1,
+    "recallAt5": 1,
+    "labelledPairs": 10,
+    "surfacedPairs": 4,
+    "correctSurfacedPairs": 3,
+    "surfacedRecall": 0.3,
+    "surfacedPrecision": 0.75,
+    "falseMatchRate": 0.25,
+    "falsePositives": [
+      {
+        "lost": "Spiral notebook with physics notes",
+        "found": "Green notebook with chemistry notes",
+        "score": 46
+      }
+    ],
+    "misses": []
+  },
+  "humanConfirmedRecoveryRate": null,
+  "notes": [
+    "Scores are candidate-ranking scores, not calibrated probabilities of ownership.",
+    "False-match rate is the share of surfaced pairs (score >= threshold) whose lost/found items are not a labelled pair.",
+    "The keyword-only baseline ranks by Jaccard similarity of title + description tokens and uses the same numeric threshold.",
+    "Human-confirmed recovery rate cannot be measured offline: it requires reviewer decisions in the running app. The labelled pairs here act as ground truth for matching only.",
+    "Dataset is synthetic and small; treat results as an initial regression baseline, not a benchmark."
+  ],
+  "regression": {
+    "passed": true,
+    "checks": [
+      {
+        "metric": "top1Accuracy",
+        "actual": 1,
+        "rule": {
+          "min": 0.9
+        },
+        "passed": true
+      },
+      {
+        "metric": "recallAt5",
+        "actual": 1,
+        "rule": {
+          "min": 0.9
+        },
+        "passed": true
+      },
+      {
+        "metric": "surfacedRecall",
+        "actual": 1,
+        "rule": {
+          "min": 0.9
+        },
+        "passed": true
+      },
+      {
+        "metric": "surfacedPrecision",
+        "actual": 0.8333333333333334,
+        "rule": {
+          "min": 0.7
+        },
+        "passed": true
+      },
+      {
+        "metric": "falseMatchRate",
+        "actual": 0.16666666666666663,
+        "rule": {
+          "max": 0.25
+        },
+        "passed": true
+      },
+      {
+        "metric": "medianRuntimeMs",
+        "actual": 14.87399999999991,
+        "rule": {
+          "max": 500
+        },
+        "passed": true
+      }
+    ]
+  }
+}

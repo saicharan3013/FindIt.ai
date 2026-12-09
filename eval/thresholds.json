@@ -1,0 +1,8 @@
+{
+  "top1Accuracy": { "min": 0.9 },
+  "recallAt5": { "min": 0.9 },
+  "surfacedRecall": { "min": 0.9 },
+  "surfacedPrecision": { "min": 0.7 },
+  "falseMatchRate": { "max": 0.25 },
+  "medianRuntimeMs": { "max": 500 }
+}

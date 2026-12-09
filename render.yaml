@@ -1,0 +1,53 @@
+# Render blueprint for FindIt.ai.
+#
+# Deploy: push this repo to GitHub, then in Render choose
+# "New > Blueprint" and point it at the repo. Render reads this file.
+#
+# The app runs as a single web service: `npm run build` compiles the React
+# client into ./dist, and `npm start` serves that build and the API together
+# on the port Render injects.
+services:
+  - type: web
+    name: findit-ai
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: MONGODB_DB_NAME
+        value: campusconnect
+      # Paste these in the Render dashboard after the first deploy.
+      # sync: false keeps them out of git and marks them as required input.
+      - key: MONGODB_URI
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      # The React app is served from the same origin as the API, so CORS is
+      # not needed for the deployed site. Set this only if you host the client
+      # somewhere else (e.g. Vercel).
+      - key: CLIENT_ORIGIN
+        sync: false
+
+    # --- Persistent image storage -------------------------------------------
+    # The free plan has an ephemeral filesystem: images uploaded to /uploads are
+    # lost on every deploy or restart. Reports themselves live in MongoDB Atlas
+    # and survive, but their photos will 404.
+    #
+    # To keep images, upgrade the service to a paid instance and uncomment the
+    # disk below. UPLOAD_DIR already points at it.
+    #
+    # disk:
+    #   name: findit-ai-uploads
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # envVars:
+    #   - key: UPLOAD_DIR
+    #     value: /var/data/uploads

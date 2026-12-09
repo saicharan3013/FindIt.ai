@@ -1,0 +1,370 @@
+{
+  "description": "Synthetic evaluation set for the Matchmaking Agent. Ten labeled lost/found pairs plus twelve unrelated reports that share realistic confusable features (other black cases, other backpacks, other notebooks). No real student data. aiAttributes mirror what the live vision model typically returns.",
+  "threshold": 45,
+  "pairs": [
+    { "lostId": "L-earbuds", "foundId": "F-earbuds" },
+    { "lostId": "L-backpack", "foundId": "F-backpack" },
+    { "lostId": "L-bottle", "foundId": "F-bottle" },
+    { "lostId": "L-calculator", "foundId": "F-calculator" },
+    { "lostId": "L-keys", "foundId": "F-keys" },
+    { "lostId": "L-glasses", "foundId": "F-glasses" },
+    { "lostId": "L-hoodie", "foundId": "F-hoodie" },
+    { "lostId": "L-id-holder", "foundId": "F-id-holder" },
+    { "lostId": "L-umbrella", "foundId": "F-umbrella" },
+    { "lostId": "L-charger", "foundId": "F-charger" }
+  ],
+  "items": [
+    {
+      "id": "L-earbuds", "type": "lost", "category": "Electronics",
+      "title": "Black wireless earbuds case", "location": "Central Library · 2nd floor", "itemDate": "2026-12-08",
+      "description": "Small matte black oval charging case for wireless earbuds. Tiny green indicator on the front. It probably slipped out of my pocket while I was studying.",
+      "aiAttributes": {
+        "object": "wireless earbuds charging case", "color": "black",
+        "visibleFeatures": ["oval case", "small green LED", "matte finish", "hinged lid"],
+        "visualSummary": "A small matte black oval wireless earbuds charging case with a tiny green front indicator.",
+        "keywords": ["earbuds", "charging case", "black", "oval", "led"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-earbuds", "type": "found", "category": "Electronics",
+      "title": "Black earbuds case found", "location": "Central Library · Reading area", "itemDate": "2026-12-08",
+      "description": "Found a dark oval earbud charging case on a desk near the reading area. Small status light on the front. Handed in for owner verification.",
+      "aiAttributes": {
+        "object": "earbud charging case", "color": "black",
+        "visibleFeatures": ["oval case", "front status light", "matte finish", "compact"],
+        "visualSummary": "A compact dark black oval wireless earbud case with a small status light.",
+        "keywords": ["earbud case", "black", "oval", "charging", "light"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-backpack", "type": "lost", "category": "Bags & Backpacks",
+      "title": "Blue campus backpack", "location": "Student Centre · Cafe", "itemDate": "2026-12-07",
+      "description": "Navy blue backpack with a cracked left strap buckle and a white keychain hanging from the front zip.",
+      "aiAttributes": {
+        "object": "navy backpack", "color": "navy blue",
+        "visibleFeatures": ["cracked left strap buckle", "white keychain", "front zip pocket"],
+        "visualSummary": "A navy blue campus backpack with a damaged left buckle and a white keychain on the front zip.",
+        "keywords": ["backpack", "navy", "blue", "buckle", "keychain"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-backpack", "type": "found", "category": "Bags & Backpacks",
+      "title": "Navy backpack left at cafe", "location": "Student Centre · Front desk", "itemDate": "2026-12-07",
+      "description": "A dark blue backpack was left by the window table. The left strap buckle is cracked and there is a keyring on the zip. Kept at the front desk.",
+      "aiAttributes": {
+        "object": "backpack", "color": "dark blue",
+        "visibleFeatures": ["cracked buckle", "keyring on zip", "window table"],
+        "visualSummary": "A dark blue backpack with a cracked left buckle and a keyring attached to the zip.",
+        "keywords": ["backpack", "navy", "blue", "buckle", "keyring"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-bottle", "type": "lost", "category": "Other",
+      "title": "Silver water bottle", "location": "Sports Complex · Gym", "itemDate": "2026-12-06",
+      "description": "Insulated silver metal water bottle with a dented cap and a blue sticker near the base.",
+      "aiAttributes": {
+        "object": "metal water bottle", "color": "silver",
+        "visibleFeatures": ["dented cap", "blue sticker near base", "insulated steel body"],
+        "visualSummary": "A silver insulated metal water bottle with a dented lid and a blue sticker near the bottom.",
+        "keywords": ["bottle", "silver", "metal", "dented", "sticker"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-bottle", "type": "found", "category": "Other",
+      "title": "Metal water bottle found in gym", "location": "Sports Complex · Locker room", "itemDate": "2026-12-06",
+      "description": "Silver steel bottle with a dent on the lid and a blue sticker near the bottom. Left in the changing area.",
+      "aiAttributes": {
+        "object": "steel water bottle", "color": "silver",
+        "visibleFeatures": ["dented lid", "blue sticker", "steel body"],
+        "visualSummary": "A silver steel water bottle with a dented lid and a blue sticker near the bottom.",
+        "keywords": ["bottle", "silver", "steel", "dented", "sticker"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-calculator", "type": "lost", "category": "Electronics",
+      "title": "Casio scientific calculator", "location": "Engineering Block · Room 204", "itemDate": "2026-12-05",
+      "description": "Black Casio fx-991 scientific calculator. The name sticker peeled off and there is a small scratch across the screen.",
+      "aiAttributes": {
+        "object": "scientific calculator", "color": "black",
+        "visibleFeatures": ["scratched display", "peeled name sticker", "Casio branding"],
+        "visualSummary": "A black Casio scientific calculator with a scratched screen and no name label.",
+        "keywords": ["calculator", "casio", "black", "scientific", "scratch"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-calculator", "type": "found", "category": "Electronics",
+      "title": "Scientific calculator found", "location": "Engineering Block · Lecture hall B", "itemDate": "2026-12-05",
+      "description": "Black Casio calculator left after the morning lecture. Scratch across the display and no name label.",
+      "aiAttributes": {
+        "object": "Casio calculator", "color": "black",
+        "visibleFeatures": ["scratch across display", "no name label", "scientific keypad"],
+        "visualSummary": "A black Casio scientific calculator with a scratched display and no name label.",
+        "keywords": ["calculator", "casio", "black", "display", "scratch"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-keys", "type": "lost", "category": "Keys",
+      "title": "Keys with red lanyard", "location": "Main Gate · Security desk", "itemDate": "2026-12-04",
+      "description": "Three keys on a red fabric lanyard with a small metal tag. I noticed they were gone after leaving the main gate.",
+      "aiAttributes": {
+        "object": "key set", "color": "red",
+        "visibleFeatures": ["red fabric lanyard", "three keys", "small metal tag"],
+        "visualSummary": "A set of three keys attached to a red fabric lanyard with a small metal tag.",
+        "keywords": ["keys", "lanyard", "red", "metal tag"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-keys", "type": "found", "category": "Keys",
+      "title": "Red lanyard keys handed in", "location": "Main Gate · Security desk", "itemDate": "2026-12-04",
+      "description": "A set of three keys on a red lanyard was handed to security near the main gate. There is a small metal tag on the ring.",
+      "aiAttributes": {
+        "object": "keys on lanyard", "color": "red",
+        "visibleFeatures": ["red lanyard", "three keys", "metal tag"],
+        "visualSummary": "Three keys on a red fabric lanyard with a small metal tag.",
+        "keywords": ["keys", "lanyard", "red", "tag"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-glasses", "type": "lost", "category": "Other",
+      "title": "Brown frame glasses", "location": "Cafeteria · Table area", "itemDate": "2026-12-08",
+      "description": "Rectangular brown tortoiseshell glasses kept in a soft black case. I left them on a table while getting lunch.",
+      "aiAttributes": {
+        "object": "eyeglasses", "color": "brown",
+        "visibleFeatures": ["rectangular tortoiseshell frame", "soft black case"],
+        "visualSummary": "Rectangular brown tortoiseshell eyeglasses in a soft black case.",
+        "keywords": ["glasses", "brown", "tortoiseshell", "rectangular", "case"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-glasses", "type": "found", "category": "Other",
+      "title": "Glasses in black case", "location": "Cafeteria · Cleaning desk", "itemDate": "2026-12-08",
+      "description": "Found rectangular brown-framed glasses inside a soft black pouch on a cafeteria table.",
+      "aiAttributes": {
+        "object": "eyeglasses in case", "color": "brown",
+        "visibleFeatures": ["rectangular frame", "brown tortoiseshell pattern", "black soft pouch"],
+        "visualSummary": "Brown rectangular tortoiseshell glasses inside a soft black case.",
+        "keywords": ["glasses", "brown", "rectangular", "black case", "tortoiseshell"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-hoodie", "type": "lost", "category": "Clothing",
+      "title": "Grey hoodie size M", "location": "Library · Study pods", "itemDate": "2026-12-07",
+      "description": "Plain grey hoodie, medium, with a small ink stain on the left cuff. I think I left it in a study pod.",
+      "aiAttributes": {
+        "object": "hoodie", "color": "grey",
+        "visibleFeatures": ["size medium", "ink stain on left cuff", "plain design"],
+        "visualSummary": "A plain grey medium hoodie with a small ink stain on the left cuff.",
+        "keywords": ["hoodie", "grey", "medium", "ink stain", "cuff"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-hoodie", "type": "found", "category": "Clothing",
+      "title": "Grey hoodie left in study pod", "location": "Library · Lost property", "itemDate": "2026-12-07",
+      "description": "A plain grey hoodie in size medium was left in study pod 4. There is a small ink mark on one cuff.",
+      "aiAttributes": {
+        "object": "hoodie", "color": "grey",
+        "visibleFeatures": ["medium size", "ink mark on cuff", "plain"],
+        "visualSummary": "A plain grey medium hoodie with a small ink mark on the cuff.",
+        "keywords": ["hoodie", "grey", "medium", "stain", "cuff"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-id-holder", "type": "lost", "category": "ID Cards & Documents",
+      "title": "Student ID card holder", "location": "Bus Stop · North campus", "itemDate": "2026-12-06",
+      "description": "Blue plastic ID card holder on a breakaway lanyard. The card itself was removed before I lost it.",
+      "aiAttributes": {
+        "object": "ID card holder", "color": "blue",
+        "visibleFeatures": ["plastic holder", "breakaway lanyard", "empty sleeve"],
+        "visualSummary": "A blue plastic ID card holder attached to a breakaway lanyard.",
+        "keywords": ["id holder", "blue", "lanyard", "plastic", "badge"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-id-holder", "type": "found", "category": "ID Cards & Documents",
+      "title": "Blue ID holder found", "location": "Bus Stop · North campus", "itemDate": "2026-12-06",
+      "description": "Blue plastic card holder on a lanyard, empty, found near the north campus bus stop.",
+      "aiAttributes": {
+        "object": "badge holder", "color": "blue",
+        "visibleFeatures": ["plastic holder", "lanyard attached", "no card inside"],
+        "visualSummary": "An empty blue plastic ID badge holder on a lanyard.",
+        "keywords": ["id holder", "blue", "lanyard", "badge", "empty"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-umbrella", "type": "lost", "category": "Other",
+      "title": "Black compact umbrella", "location": "Arts Block · Entrance", "itemDate": "2026-12-05",
+      "description": "Folding black umbrella with a wooden handle and one bent rib. I left it by the door.",
+      "aiAttributes": {
+        "object": "folding umbrella", "color": "black",
+        "visibleFeatures": ["wooden handle", "one bent rib", "compact folding"],
+        "visualSummary": "A compact black folding umbrella with a wooden handle and one bent rib.",
+        "keywords": ["umbrella", "black", "wooden handle", "bent rib", "folding"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-umbrella", "type": "found", "category": "Other",
+      "title": "Umbrella left at arts entrance", "location": "Arts Block · Porter's office", "itemDate": "2026-12-05",
+      "description": "Compact black umbrella with a wooden handle; one rib is bent. Kept in the porter's office.",
+      "aiAttributes": {
+        "object": "umbrella", "color": "black",
+        "visibleFeatures": ["wooden handle", "bent rib", "folding"],
+        "visualSummary": "A black compact umbrella with a wooden handle and a bent rib.",
+        "keywords": ["umbrella", "black", "wooden", "bent rib"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-charger", "type": "lost", "category": "Electronics",
+      "title": "USB-C laptop charger", "location": "Computer Lab · Lab 3", "itemDate": "2026-12-09",
+      "description": "White 65W USB-C charger with a frayed cable near the plug. I left it plugged in at a lab workstation.",
+      "aiAttributes": {
+        "object": "USB-C power adapter", "color": "white",
+        "visibleFeatures": ["65W brick", "frayed cable near plug", "USB-C connector"],
+        "visualSummary": "A white 65W USB-C laptop power adapter with a slightly frayed cable near the plug.",
+        "keywords": ["charger", "usb-c", "white", "65w", "frayed cable"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-charger", "type": "found", "category": "Electronics",
+      "title": "White USB-C charger found in lab", "location": "Computer Lab · Front desk", "itemDate": "2026-12-09",
+      "description": "White 65W USB-C power adapter with a cable that is slightly frayed near the connector, left in computer lab 3.",
+      "aiAttributes": {
+        "object": "laptop charger", "color": "white",
+        "visibleFeatures": ["65W adapter", "frayed cable near connector", "USB-C"],
+        "visualSummary": "A white USB-C laptop charger with a frayed cable near the connector.",
+        "keywords": ["charger", "usb-c", "white", "adapter", "frayed"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-phone-case", "type": "found", "category": "Electronics",
+      "title": "Black phone case found", "location": "Central Library · Entrance", "itemDate": "2026-12-08",
+      "description": "Black silicone phone case found on a bench near the library entrance. No phone inside.",
+      "aiAttributes": {
+        "object": "phone case", "color": "black",
+        "visibleFeatures": ["silicone material", "camera cutout", "empty"],
+        "visualSummary": "A black silicone phone case with a camera cutout.",
+        "keywords": ["phone case", "black", "silicone", "cover"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-tote", "type": "found", "category": "Bags & Backpacks",
+      "title": "Green tote bag", "location": "Cafeteria · Counter", "itemDate": "2026-12-06",
+      "description": "Canvas green tote bag with books inside, left beside the cafeteria counter.",
+      "aiAttributes": {
+        "object": "tote bag", "color": "green",
+        "visibleFeatures": ["canvas material", "books inside", "open top"],
+        "visualSummary": "A green canvas tote bag containing books.",
+        "keywords": ["tote", "bag", "green", "canvas", "books"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-phone-case", "type": "lost", "category": "Electronics",
+      "title": "Clear phone case missing", "location": "Central Library · Entrance", "itemDate": "2026-12-08",
+      "description": "Clear plastic phone case, no phone inside. Last seen near the library entrance.",
+      "aiAttributes": {
+        "object": "phone case", "color": "clear",
+        "visibleFeatures": ["transparent plastic", "camera cutout"],
+        "visualSummary": "A clear plastic phone case with a camera cutout.",
+        "keywords": ["phone case", "clear", "plastic", "cover"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-thermos", "type": "found", "category": "Other",
+      "title": "White thermos flask", "location": "Sports Complex · Gym", "itemDate": "2026-12-04",
+      "description": "White thermos flask with a silver lid left in the gym.",
+      "aiAttributes": {
+        "object": "thermos flask", "color": "white",
+        "visibleFeatures": ["silver lid", "insulated flask"],
+        "visualSummary": "A white insulated thermos flask with a silver lid.",
+        "keywords": ["thermos", "flask", "white", "silver lid"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-gloves", "type": "lost", "category": "Clothing",
+      "title": "Black running gloves", "location": "Sports Complex · Track", "itemDate": "2026-12-03",
+      "description": "Pair of black running gloves, small, with a reflective stripe across the knuckles.",
+      "aiAttributes": {
+        "object": "running gloves", "color": "black",
+        "visibleFeatures": ["small size", "reflective stripe", "pair"],
+        "visualSummary": "A pair of black running gloves with reflective stripes.",
+        "keywords": ["gloves", "black", "running", "reflective"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-scarf", "type": "found", "category": "Clothing",
+      "title": "Blue scarf found", "location": "Library · Reading area", "itemDate": "2026-12-07",
+      "description": "Light blue knitted scarf left on a chair in the library reading area.",
+      "aiAttributes": {
+        "object": "scarf", "color": "light blue",
+        "visibleFeatures": ["knitted wool", "long scarf"],
+        "visualSummary": "A light blue knitted scarf.",
+        "keywords": ["scarf", "blue", "knitted", "wool"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-notebook", "type": "lost", "category": "Books & Stationery",
+      "title": "Spiral notebook with physics notes", "location": "Engineering Block · Room 204", "itemDate": "2026-12-05",
+      "description": "Blue spiral notebook with handwritten physics notes and a red tab on one page.",
+      "aiAttributes": {
+        "object": "spiral notebook", "color": "blue",
+        "visibleFeatures": ["handwritten physics notes", "red page tab", "spiral binding"],
+        "visualSummary": "A blue spiral notebook filled with handwritten physics notes and a red tab.",
+        "keywords": ["notebook", "spiral", "blue", "physics", "red tab"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-notebook", "type": "found", "category": "Books & Stationery",
+      "title": "Green notebook with chemistry notes", "location": "Engineering Block · Lecture hall B", "itemDate": "2026-12-05",
+      "description": "Green spiral notebook with chemistry notes inside and a yellow tab on one page.",
+      "aiAttributes": {
+        "object": "spiral notebook", "color": "green",
+        "visibleFeatures": ["chemistry notes", "yellow page tab", "spiral binding"],
+        "visualSummary": "A green spiral notebook containing chemistry notes with a yellow tab.",
+        "keywords": ["notebook", "spiral", "green", "chemistry", "yellow tab"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-buds-white", "type": "lost", "category": "Electronics",
+      "title": "White wireless earbuds", "location": "Central Library · 2nd floor", "itemDate": "2026-12-04",
+      "description": "White wireless earbuds in a charging case, the right bud is missing.",
+      "aiAttributes": {
+        "object": "wireless earbuds", "color": "white",
+        "visibleFeatures": ["charging case", "right bud missing", "stem design"],
+        "visualSummary": "White wireless earbuds in an open charging case with the right bud missing.",
+        "keywords": ["earbuds", "white", "wireless", "charging case", "missing bud"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-watch", "type": "found", "category": "Jewelry & Watches",
+      "title": "Silver wristwatch found", "location": "Sports Complex · Changing room", "itemDate": "2026-12-02",
+      "description": "Silver analogue wristwatch with a leather strap, found in the gym changing room.",
+      "aiAttributes": {
+        "object": "analogue wristwatch", "color": "silver",
+        "visibleFeatures": ["leather strap", "analogue face"],
+        "visualSummary": "A silver analogue wristwatch with a leather strap.",
+        "keywords": ["watch", "silver", "analogue", "leather strap"], "source": "gemini"
+      }
+    },
+    {
+      "id": "L-wallet", "type": "lost", "category": "Wallets & Money",
+      "title": "Brown leather wallet", "location": "Cafeteria · Seating", "itemDate": "2026-12-09",
+      "description": "Brown bifold wallet, no cash inside, contains a library card.",
+      "aiAttributes": {
+        "object": "bifold wallet", "color": "brown",
+        "visibleFeatures": ["leather", "bifold", "library card inside"],
+        "visualSummary": "A brown leather bifold wallet containing a library card.",
+        "keywords": ["wallet", "brown", "leather", "bifold", "library card"], "source": "gemini"
+      }
+    },
+    {
+      "id": "F-wallet-black", "type": "found", "category": "Wallets & Money",
+      "title": "Black wallet found", "location": "Bus Stop · North campus", "itemDate": "2026-12-08",
+      "description": "Black leather wallet found near the bus stop. No identification inside.",
+      "aiAttributes": {
+        "object": "wallet", "color": "black",
+        "visibleFeatures": ["leather", "empty", "bifold"],
+        "visualSummary": "A black leather bifold wallet.",
+        "keywords": ["wallet", "black", "leather", "bifold"], "source": "gemini"
+      }
+    }
+  ]
+}

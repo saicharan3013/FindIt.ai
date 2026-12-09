@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.freebuff/
+.env
+.env.*
+!.env.example
+server/data/store.json
+server/uploads/*
+!server/uploads/.gitkeep
+.DS_Store
