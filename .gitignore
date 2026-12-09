@@ -8,3 +8,6 @@ server/data/store.json
 server/uploads/*
 !server/uploads/.gitkeep
 .DS_Store
+
+.vercel
+.env*
